@@ -6,6 +6,13 @@ made by songyungjoon&amp;sonhyungjoon for mobile &amp; PC
 
 별도의 설치나 고사양 그래픽카드 없이, 단 하나의 HTML 파일(약 3.3MB)만으로 브라우저에서 바로 즐길 수 있는 3D 1인칭 전술 저격 웹게임 5메가 전술 스나이퍼 (5MB RETRO TACTICAL)입니다. 2013년형 맥북 같은 구형 PC는 물론 스마트폰에서도 부드럽게 돌아가도록 경량화했습니다.
 
+<img width="1125" height="2295" alt="IMG_0548" src="https://github.com/user-attachments/assets/9c989a32-72ab-4c1c-825b-37ace7469b65" />
+<img width="1125" height="2299" alt="IMG_0549" src="https://github.com/user-attachments/assets/6fae8adc-055e-4e9e-9e62-f16f62a2faa6" />
+<img width="1125" height="1974" alt="IMG_0550" src="https://github.com/user-attachments/assets/1fcdee70-2d93-45f9-9584-f9433a23811a" />
+
+<img width="985" height="1185" alt="스크린샷 2026-11-26 오후 5 48 16" src="https://github.com/user-attachments/assets/d4c36c8b-f252-4733-98d1-48807aa133cf" />
+<img width="993" height="1123" alt="스크린샷 2026-11-26 오후 5 48 38" src="https://github.com/user-attachments/assets/9702942b-96a2-4ee8-95e4-7594786d51ea" />
+
 ### 주요 특징
 
 * **무설치 단일 파일 & 크로스 플랫폼**: Three.js 기반 3D FPP 엔진을 단일 HTML에 담아 PC(키보드·마우스)와 모바일(터치 조이스틱·차량 전용 운전 패드) 모두 지원합니다.
@@ -13,17 +20,24 @@ made by songyungjoon&amp;sonhyungjoon for mobile &amp; PC
 * **전술 저격 & 탄도 물리**: 7.92mm 볼트액션, 7.62mm 장거리 저격총, 7.62mm 반자동 지정사수총, .300 매그넘, 12.7mm 대물저격총 등 5종의 화기와 배율 스코프, 탄도 낙차, 연막탄·섬광탄·파편 수류탄, 공유 박격포 포격, 킬캠 리플레이를 구현했습니다.
 * **한국어 / 영어 전환**: 로비와 인게임 HUD, 전술 지도, 알림까지 한·영 실시간 전환을 지원합니다.
 
+<img width="1125" height="2074" alt="IMG_0547" src="https://github.com/user-attachments/assets/5beecff1-1593-4e54-961f-1d7e39b72701" />
+
 ### 9개의 개성 있는 전장
 
 1. **제1전장 — 산악 분지**: 수송기 강하 후 고층 저격 타워와 공유 박격포를 활용하는 주간 표준 생존전
 2. **제2전장 — 황혼 안개 분지**: 짙은 안개 속에서 쌍안경과 박격포 조명탄으로 적을 찾아내는 안개 저격전
 3. **제3전장 — 여명 구릉지대**: 완만한 구릉 능선, 전술 장갑차, 목조 관측초소가 어우러진 밸런스 전장
+<img width="1626" height="1228" alt="스크린샷 2026-11-26 오후 5 52 13" src="https://github.com/user-attachments/assets/b8e96a34-a66a-4ae2-9e78-55d710e9c361" />
 4. **제4전장 — 8층 펜로즈 호텔**: 32개 객실과 양끝 무한루프 계단에서 벌어지는 실내 근접·추격전
 5. **제5전장 — 원형 성벽 시가지**: 와이어 기동(E/F)으로 건물 지붕과 +115m 외곽 성벽을 오가는 입체 시가전
+<img width="1621" height="1217" alt="스크린샷 2026-11-26 오후 5 56 42" src="https://github.com/user-attachments/assets/4bcf3f2d-0c35-46ab-9df2-8926a2749499" />
 6. **제6전장 — 고대 피라미드 미궁**: 열쇠로 석문을 열고 중앙 수호 보스를 처치해 비보 상자를 탈취하는 토벌전
 7. **제7전장 — 5층 부유성 회랑**: 1층과 5층이 상하 루프로 연결되고, 처치 시 생존자 위치가 바뀌는 공간 스위치전
+<img width="1625" height="1231" alt="스크린샷 2026-11-26 오후 6 00 51" src="https://github.com/user-attachments/assets/619dbe9a-6d8b-4f12-a991-aefa18521b80" />
 8. **제8전장 — 전술 보급기지**: 블루·레드 팀이 상대 설대에 폭탄을 설치(3초)하고 해체(4.2초)하는 3판 2선승 폭파전
+<img width="1628" height="1227" alt="스크린샷 2026-11-26 오후 6 02 19" src="https://github.com/user-attachments/assets/998a8be5-b907-4423-ba99-0b5cd837eb5e" />
 9. **제9전장 — 흑해 고립섬 (8×8km)**: 비무장 강하 후 건물 파밍, 4×4 지프·세단·고속단정 운전, 해협 대교 도하와 8단계 블루존 생존을 즐기는 배틀로얄 전장
+<img width="1618" height="1224" alt="스크린샷 2026-11-26 오후 6 04 31" src="https://github.com/user-attachments/assets/a99d3352-c254-423f-890a-54f4c85b003a" />
 
 ### 간단한 조작법 (PC 기준)
 
@@ -35,7 +49,7 @@ made by songyungjoon&amp;sonhyungjoon for mobile &amp; PC
 
 즐거운 시간 되세요.
 
-
+<img width="1218" height="563" alt="IMG_0551" src="https://github.com/user-attachments/assets/865961f0-5f99-48bf-b70f-5684d343080a" />
 
 Hello! I built this web game because I wanted to play a shooter on my 13-year-old MacBook.
 
